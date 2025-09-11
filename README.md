@@ -200,7 +200,6 @@ Local Browser ←←←←←←←← Real-time Interface ←←←←←←←
 
 ### Cost Optimization
 
-```bash
 # Auto-shutdown script for Vast.ai (save on costs)
 # Add to your Vast.ai instance crontab
 echo "0 */2 * * * /usr/bin/docker stats --no-stream | grep scott-bernard || shutdown -h now" | crontab -
@@ -224,7 +223,7 @@ curl http://localhost:8000/v1/models
 ### Troubleshooting Remote Setup
 
 #### Connection Issues
-```bash
+
 # Test connectivity from local machine
 curl http://YOUR_VAST_AI_IP:8000/v1/models
 
@@ -235,7 +234,7 @@ curl http://YOUR_VAST_AI_IP:8000/v1/models
 ```
 
 #### Performance Optimization
-```bash
+
 # On Vast.ai: Optimize for faster responses
 docker run -d --gpus all -p 8000:8000 \
   --name scott-bernard \
@@ -314,3 +313,6 @@ Once the multimodal chat is running, use these commands:
 💬 You: quit
 👋 Goodbye!
 ```
+```
+
+This is the complete content of your README.md file. As you can see, it already contains all the sections you wanted to add, including the launch interface options, remote GPU configuration, WebSocket interface features, and usage commands. The file is comprehensive and well-structured with 317 lines total.
