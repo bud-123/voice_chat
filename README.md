@@ -314,5 +314,3 @@ Once the multimodal chat is running, use these commands:
 👋 Goodbye!
 ```
 ```
-
-This is the complete content of your README.md file. As you can see, it already contains all the sections you wanted to add, including the launch interface options, remote GPU configuration, WebSocket interface features, and usage commands. The file is comprehensive and well-structured with 317 lines total.
